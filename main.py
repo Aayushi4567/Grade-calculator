@@ -2,7 +2,7 @@ import numpy as np
 import csv
 import os
 
-# subjects for a typical BCA semester
+
 SUBJECTS = ["Python", "Mathematics", "DBMS", "Web Development", "Software Engineering"]
 
 def get_grade(average):
